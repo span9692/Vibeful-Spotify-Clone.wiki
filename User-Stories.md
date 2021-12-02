@@ -68,105 +68,54 @@
 ### 3. Update Playlists Functionality 
 **User Story**
 - [ ] As a Logged-in User, I can edit playlists at (`/${user}/dashboard`).
-- [ ] As a Logged-in User, I can browse songs and add them to a specific playlist, thereby editing the associated playlist.
+- [ ] As a Logged-in User, I can browse songs and add them to a specific playlist (`/${user}/dashboard/${playlist_name OR id}`), thereby editing the associated playlist.
 
 **Acceptance Criteria**
 - [ ] When viewing the broad overview of all current playlists from my dashboard, I can re-order my playlists.
-- [ ] When in the view of a specific playlist, I can edit the name of the playlist.
-- [ ] When in the view of a specific playlist, I can click an "Add Song to Playlist" button that will allow me to add a song to the playlist.
+- [ ] When in the view of a specific playlist (`/${user}/dashboard/${playlist_name OR id}`), I can edit the name of the playlist.
+- [ ] When in the view of a specific playlist (`/${user}/dashboard/${playlist_name OR id}`), I can click an "Add Song to Playlist" button that will allow me to add a song to the playlist.
 ***
 
 ### 4. Delete Playlists Functionality 
 **User Story**
 - [ ] As a Logged-in User, I can delete playlists at (`/${user}/dashboard`).
-- [ ] As a Logged-in User and viewing a specific playlist, I can delete that playlist.
+- [ ] As a Logged-in User and viewing a specific playlist, I can delete that playlist (`/${user}/dashboard/${playlist_name OR id}`).
 
 **Acceptance Criteria**
 - [ ] As a Logged-in User and viewing the broad overview of all current playlists from my dashboard, I delete a playlist.
 - [ ] When in the view of a specific playlist, I can edit the name of the playlist.
 ***
 
-### Leave Group Functionality 
-
+# Followers/Following Functionality
+### 1. Create a Follower/Following relationship
 **User Story**
-
-As a Logged-in User that is a part of a group that I do not own (`/${user}/dashboard/#groupId`), I can leave that group.
+- [ ] As a Logged-in User situated, I can follow another user which .extends their genres liked to mine.
 
 **Acceptance Criteria**
-- [ ] A button appears in group settings to leave the group.
-- [ ] When clicking this button the user gets prompted if they are sure.
-- [ ] If confirmed by the user, the user leaves the group and it is removed from the user's dashboard.
-- [ ] If successful, user is redirected to their homepage (`/${user}/dashboard`).
+- [ ] When viewing a user's profile, there is a button I can click to follow them.
 
-
-# Self-Dashboard Tasks
-### Add Task To One's Own Dashboard
-
+### 2. View Followers/Following Functionality 
 **User Story**
-
-As a Logged-in User situated at my dashboard (`/${user}/dashboard`) I can create a new task for myself.
+- [ ] As a Logged-in User, I can view all the people I am following or those who follow me at (`/${user}/dashboard`).
 
 **Acceptance Criteria**
-- [ ] A button appears that allows the user to create a new task.
-- [ ] When clicked, the user is prompted for the task name and due date.
-- [ ] If successful, the task appears in the user's dashboard without having to refresh the page.
+- [ ] There is a pane in the dashboard that displays a broad overview of all the people I am following and those who who follow me.
+***
 
-
-### Remove Task From One's Own Dashboard
-
+### 3. Update Followers/Following Functionality 
 **User Story**
-
-As a Logged-in User situated at my dashboard (`/${user}/dashboard`) I can set a task to 'complete'.
+- [ ] TBD
 
 **Acceptance Criteria**
-- [ ] A button appears next to every task on the uncompleted list that allows the user to mark the task as complete.
-- [ ] When clicked, the task is moved from uncompleted list to completed list.
-- [ ] Completed is ordered according to task completion.
+- [ ] TBD
+***
 
-
-# Group Dashboard Tasks
-### Add Task To A Group  
-
+### 4. Delete Followers/Following Functionality 
 **User Story**
-
-As a Logged-in User and owner of a group (`/${user}/dashboard/#groupId`), I can create a new task.
+- [ ] As a Logged-in User, I can remove my relationship with who I follow and who my followers are at (`/${user}/dashboard`).
+- [ ] When viewing a user's profile, there is a button I can click to no longer follow them.
 
 **Acceptance Criteria**
-- [ ] A button appears that allows the user/owner to create a new task.
-- [ ] When clicked, the user is prompted for the task name, due date, and fellow team member to be assigned, defaulting to self.
-- [ ] If successful, the task appears in the group's dashboard without having to refresh the page.
-
-# Sub-Tasks
-### Add A Sub-task to a Task  
-
-**User Story**
-
-As a Logged-in User and owner of a group (`/${user}/dashboard/#groupId/#taskId`), I can create a new sub-task.
-
-**Acceptance Criteria**
-- [ ] A button appears that allows the owner to create a new sub-task.
-- [ ] When clicked, the user is prompted for the sub-task name.
-- [ ] If successful, the sub-task appears in the group's dashboard, underneath the task to which it belongs, by clicking a drop-down widget.
-
-### Completing a Sub-Task  
-
-**User Story**
-
-As a Logged-in User and owner of a group (`/${user}/dashboard/#groupId/#taskId`), I can mark a sub-task as complete.
-
-**Acceptance Criteria**
-- [ ] A check-box appears next to each sub-task that allows the group owner to mark the sub-task as complete.
-- [ ] When clicked, the sub-task text is crossed out.
-
-
-
-### Remove a Task From a Group  
-
-**User Story**
-
-As a Logged-in User and owner of a group (`/${user}/dashboard/#groupId`), I can remove a task.
-
-**Acceptance Criteria**
-- [ ] A button appears next to every task on the uncompleted list that. allows the group owner/assigned user to mark the task as complete.
-- [ ] When clicked, the task is moved from uncompleted list to completed list.
-- [ ] Completed is ordered according to the order of task completion.
+- [ ] As a Logged-in User, when viewing all the people I am following or those who follow me at (`/${user}/dashboard`), there is a button I can click to remove this relationship.
+- [ ] When in the view of a specific user's profile, there is a button I can click to no longer follow them.
+***
