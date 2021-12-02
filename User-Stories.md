@@ -73,7 +73,6 @@
 **Acceptance Criteria**
 - [ ] When viewing the broad overview of all current playlists from my dashboard, I can re-order my playlists.
 - [ ] When in the view of a specific playlist (`/${user}/dashboard/${playlist_name OR id}`), I can edit the name of the playlist.
-- [ ] When in the view of a specific playlist (`/${user}/dashboard/${playlist_name OR id}`), I can click an "Add Song to Playlist" button that will allow me to add a song to the playlist.
 ***
 
 ### 4. Delete Playlists Functionality 
@@ -103,15 +102,7 @@
 - [ ] There is a pane in the dashboard that displays a broad overview of all the people I am following and those who who follow me.
 ***
 
-### 3. Update Followers/Following Functionality 
-**User Story**
-- [ ] TBD
-
-**Acceptance Criteria**
-- [ ] TBD
-***
-
-### 4. Delete Followers/Following Functionality 
+### 3. Delete Followers/Following Functionality 
 **User Story**
 - [ ] As a Logged-in User, I can remove my relationship with who I follow and who my followers are at (`/${user}/dashboard`).
 - [ ] When viewing a user's profile, there is a button I can click to no longer follow them.
@@ -127,7 +118,7 @@
 - [ ] As a Logged-in User, I can search for meta-information regarding
 * artists 
 * songs (song titles and song albums)
-* playlists (my own and other users' playlists)
+* playlists (my own playlists)
 
 **Acceptance Criteria**
 - [ ] There is a search link on the left. Upon clicking it, a search bar is rendered at the top of the main page.
