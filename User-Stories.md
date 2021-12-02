@@ -89,10 +89,11 @@
 # Followers/Following Functionality
 ### 1. Create a Follower/Following relationship
 **User Story**
-- [ ] As a Logged-in User situated, I can follow another user which .extends their genres liked to mine.
+- [ ] As a Logged-in User, I can follow another user which .extends their genres liked to mine.
 
 **Acceptance Criteria**
 - [ ] When viewing a user's profile, there is a button I can click to follow them.
+***
 
 ### 2. View Followers/Following Functionality 
 **User Story**
@@ -118,4 +119,24 @@
 **Acceptance Criteria**
 - [ ] As a Logged-in User, when viewing all the people I am following or those who follow me at (`/${user}/dashboard`), there is a button I can click to remove this relationship.
 - [ ] When in the view of a specific user's profile, there is a button I can click to no longer follow them.
+***
+
+# Search
+### Search Functionality
+**User Story**
+- [ ] As a Logged-in User, I can search for meta-information regarding
+* artists 
+* songs (song titles and song albums)
+* playlists (my own and other users' playlists)
+
+**Acceptance Criteria**
+- [ ] There is a search link on the left. Upon clicking it, a search bar is rendered at the top of the main page.
+- [ ] Upon typing and completing a search term in the search bar, the to results in songs, artists, and playlists are displayed.
+
+# Continuous play while navigating site
+**User Story**
+- [ ] As a Logged-in User, I can play a song and this persists as I browse through the different elements of the site.
+
+**Acceptance Criteria**
+- [ ] When clicking on songs, playlists, or profiles, the song does not stop playing.
 ***
