@@ -134,6 +134,7 @@
 - [ ] Upon typing and completing a search term in the search bar, the to results in songs, artists, and playlists are displayed.
 
 # Continuous play while navigating site
+### Continuous Play Functionality
 **User Story**
 - [ ] As a Logged-in User, I can play a song and this persists as I browse through the different elements of the site.
 
