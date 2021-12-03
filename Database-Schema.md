@@ -1,7 +1,6 @@
 Link https://dbdiagram.io/d/61a9744a8c901501c0de5b64
 <p>
-  <a href="https://https://dbdiagram.io/d/61a9744a8c901501c0de5b64
-  "><Database Schema/></a>
+  <a href="https://dbdiagram.io/d/61a9744a8c901501c0de5b64">Database Schema</a>
 </p>
 <p align="center">
   <a href="https://https://dbdiagram.io/d/61a9744a8c901501c0de5b64
