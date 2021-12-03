@@ -44,7 +44,44 @@
 - [ ] When clicking this button/link the user is automatically logged in as a Demo User (previously created for showing off the app) without the need to fill out the signup/login form. 
 - [ ] The user is redirected if they successfully completed the login form.
 ***
+# Songs
+### 1. Create Song Functionality
+**User Story**
+- [ ] As a Logged-in User, I can create or add a song.
 
+**Acceptance Criteria**
+- [ ] A link/button appears in the sidebar to create a song (`/${user}/dashboard/songs/${song_name OR id}`)
+- [ ] When clicking this button/link the user gets redirected to a modal to enter meta-data for the song and also upload it.
+- [ ] The song is created and stored without a page re-render on (`/${user}/dashboard/`) which points to (`/${user}/dashboard/${song_name OR id}`)
+***
+
+### 2. View Songs Functionality 
+**User Story**
+- [ ] As a Logged-in User, I can view all my current songs at (`/${user}/dashboard/songs/`).
+
+**Acceptance Criteria**
+- [ ] There is a pane in the sidebar that I can click to directly view all my songs.
+- [ ] In the user dashboard (`/${user}/dashboard/`), there is also a component or row that displays all my songs.
+***
+
+### 3. Update Songs Functionality 
+**User Story**
+- [ ] As a Logged-in User, I can edit my songs at (`/${user}/dashboard/songs`).
+
+**Acceptance Criteria**
+- [ ] When viewing a broad list of my songs, I can select a specific song to edit its details.
+- [ ] When in the view of a specific song (`/${user}/dashboard/songs/${song_name OR id}`), I can edit the meta-data of the song.
+***
+
+### 4. Delete Songs Functionality 
+**User Story**
+- [ ] As a Logged-in User, I can delete songs at (`/${user}/dashboard/songs`).
+- [ ] As a Logged-in User and viewing a specific song, I can delete that song (`/${user}/dashboard/songs/${song_name OR id}`).
+
+**Acceptance Criteria**
+- [ ] As a Logged-in User and viewing the broad overview of all current songs from my dashboard, I can delete a song.
+- [ ] When in the view of a specific song, I can delete the specific song.
+***
 # Playlists
 ### 1. Create Playlist Functionality 
 **User Story**
@@ -81,8 +118,8 @@
 - [ ] As a Logged-in User and viewing a specific playlist, I can delete that playlist (`/${user}/dashboard/${playlist_name OR id}`).
 
 **Acceptance Criteria**
-- [ ] As a Logged-in User and viewing the broad overview of all current playlists from my dashboard, I delete a playlist.
-- [ ] When in the view of a specific playlist, I can edit the name of the playlist.
+- [ ] As a Logged-in User and viewing the broad overview of all current playlists from my dashboard, I can delete a playlist.
+- [ ] When in the view of a specific playlist, I can delete the playlist.
 ***
 
 # Followers/Following Functionality
