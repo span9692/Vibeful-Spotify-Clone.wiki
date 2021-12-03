@@ -1,8 +1,9 @@
 Link https://dbdiagram.io/d/61a9744a8c901501c0de5b64
-
-<p align="center">
-<a href="https://https://dbdiagram.io/d/61a9744a8c901501c0de5b64
+<p>
+  <a href="https://https://dbdiagram.io/d/61a9744a8c901501c0de5b64
   " target="_blank"><Database Schema/></a>
+</p>
+<p align="center">
   <a href="https://https://dbdiagram.io/d/61a9744a8c901501c0de5b64
   " target="_blank"><img src="https://github.com/span9692/Spotify-Python-Project/blob/66a479025fa695aea0448e10f5e27e037c043261/spotify-clone.png"
   alt="Database Schema"/></a>
