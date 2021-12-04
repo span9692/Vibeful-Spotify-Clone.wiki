@@ -1,23 +1,22 @@
 <p>
-  <a href="https://dbdiagram.io/d/61a9744a8c901501c0de5b64">Database Schema</a>
+  <a href="https://dbdiagram.io/d/61aab17c8c901501c0e00233">Database Schema</a>
 </p>
 <p align="center">
-  <a href="https://https://dbdiagram.io/d/61a9744a8c901501c0de5b64
-  " target="_blank"><img src="https://github.com/span9692/Spotify-Python-Project/blob/66a479025fa695aea0448e10f5e27e037c043261/spotify-clone.png"
-  alt="Database Schema"/></a>
+  <a href="https://github.com/span9692/Spotify-Python-Project/blob/e3ffb489b74b652ca0da3b31d542d67d7a2810d6/spotify-clone1.png"/></a>
   <br>
 </p>
 
 # `Users`
-| column name    | data type     | details               |
-|----------------|---------------|-----------------------|
-| id             | integer       | not null, primary key |
-| first_name     | varchar(50)   | not null              |
-| last_name      | varchar(50)   | not null              |
-| email          | varchar(50)   | not null, unique      |
-| hashedPassword | string.binary | not null              |
-| createdAt      | datetime      | not null              |
-| updatedAt      | datetime      | not null              |
+| column name      | data type     | details               |
+|----------------  |---------------|-----------------------|
+| id               | integer       | not null, primary key |
+| first_name       | varchar(50)   | not null              |
+| last_name        | varchar(50)   | not null              |
+| profile_picture  | varchar       | not null              |
+| email            | varchar(50)   | not null, unique      |
+| hashedPassword   | string.binary | not null              |
+| createdAt        | datetime      | not null              |
+| updatedAt        | datetime      | not null              |
 
 
 # `Follows`
