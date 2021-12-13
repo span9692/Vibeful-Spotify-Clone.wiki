@@ -10,36 +10,30 @@
 | column name      | data type     | details               |
 |----------------  |---------------|-----------------------|
 | id               | integer       | not null, primary key |
-| first_name       | varchar(50)   | not null              |
-| last_name        | varchar(50)   | not null              |
-| profile_picture  | varchar       | not null              |
-| email            | varchar(50)   | not null, unique      |
-| hashedPassword   | string.binary | not null              |
-| createdAt        | datetime      | not null              |
-| updatedAt        | datetime      | not null              |
+| first_name       | varchar(40)   | not null              |
+| last_name        | varchar(40)   | not null              |
+| profile_picture  | varchar(255)       | not null              |
+| email            | varchar(255)   | not null, unique      |
+| hashedPassword   | varchar(255) | not null              |
 
 
-# `Follows`
+# `Follow_list`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| follower_id | integer   | not null, foreign key |
-| followee_id | integer   | not null, foreign key |
-| createdAt   | timestamp | not null              |
-| updatedAt   | timeStamp | not null              |
-* `follower_id` references `Users` table
-* `followee_id` references `Users` table
+| follower_id | integer   | not null, foreign key, primary key |
+| followee_id | integer   | not null, foreign key, primary key |
+* `follower_id` references `Users(id)` table
+* `followee_id` references `Users(id)` table
 
 
 # `Playlists`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| playlist_name | integer   | not null              |
+| playlist_name | var(50)   | not null              |
 | owner_id      | integer   | not null, foreign key |
-| createdAt     | timestamp | not null              |
-| updatedAt     | timeStamp | not null              |
-* `owner_id` references `Users` table
+| playlist_pic  | varchar(255)   | not null |
+* `owner_id` references `Users(id)` table
 
 
 # `Songs`
@@ -50,20 +44,16 @@
 | artist         | varchar(50)   | not null              |
 | album          | varchar(50)   | not null              |
 | genre          | varchar(50)   | not null              |
-| createdAt      | datetime      | not null              |
-| updatedAt      | datetime      | not null              |
-
+| url            | varchar(255)  | not null              |
+| cover          | varchar(255)  | not null              |
 
 # `Playlist_songs`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| playlist_id   | integer   | not null, foreign key |
-| songs_id      | integer   | not null, foreign key |
-| createdAt     | timestamp | not null              |
-| updatedAt     | timeStamp | not null              |
-* `playlist_id` references `Playlist` table
-* `songs_id` references `Songs` table
+| playlist_id   | integer   | not null, foreign key, primary_key |
+| songs_id      | integer   | not null, foreign key, primary_key |
+* `playlist_id` references `Playlist(id)` table
+* `songs_id` references `Songs(id)` table
 
 
 
