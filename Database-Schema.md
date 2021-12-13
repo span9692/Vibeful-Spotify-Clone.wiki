@@ -2,7 +2,7 @@
   <a href="https://dbdiagram.io/d/61aab17c8c901501c0e00233">Database Schema</a>
 </p>
 
- ![Database schema](https://github.com/span9692/Spotify-Python-Project/blob/e3ffb489b74b652ca0da3b31d542d67d7a2810d6/spotify-clone1.png)
+ ![Database schema](https://cdn.discordapp.com/attachments/917541871457275925/919842362950316042/unknown.png)
   <br>
 
 
